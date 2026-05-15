@@ -1,4 +1,4 @@
-# tf-localstack-labs
+# terraforming-local-universe
 
 Repositório de estudos de arquitetura AWS com Terraform e LocalStack.
 
